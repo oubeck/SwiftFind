@@ -1,0 +1,13 @@
+# Everything 运行时数据与二进制（包含全盘文件路径及本机卷 GUID，严禁上传！）
+engine/Everything.db
+engine/Everything.exe
+engine/Everything.ini
+engine/*.db
+engine/*.tmp
+
+# 运行日志与临时文件
+*.log
+*.bak
+*.zip
+Thumbs.db
+.DS_Store

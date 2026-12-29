@@ -1,0 +1,15 @@
+; SwiftFind Embedded Everything Portable Engine Config
+[Everything]
+app_data=0
+run_in_background=1
+show_tray_icon=0
+check_for_updates_on_startup=0
+index_size=1
+index_date_modified=1
+fast_size_sort=1
+fast_date_modified_sort=1
+auto_include_fixed_volumes=1
+auto_include_removable_volumes=0
+allow_http_server=0
+allow_etp_server=0
+hide_empty_search_results=0
