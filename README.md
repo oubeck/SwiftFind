@@ -38,6 +38,8 @@
 
 - 底层高速索引引擎由 [voidtools Everything](https://www.voidtools.com/) 提供（Everything 为 voidtools 免费软件，非本开源协议涵盖部分）。
 - 界面渲染基于 Microsoft Edge WebView2。
+- <img width="902" height="509" alt="image" src="https://github.com/user-attachments/assets/0ff8e589-e287-4a9f-aded-813c40160aa4" />
+
 
 ## 开源协议
 
